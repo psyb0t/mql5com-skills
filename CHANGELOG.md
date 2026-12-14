@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.2 (2026-12-14)
+
+- Link each Workshop skill to its full video tutorial, plus the custom alerts walkthrough for Multi Timeframe Signal Workshop.
+
 ## v0.1.1 (2026-12-14)
 
 - Explain how each Workshop reads and reloads strategy, scan and signal files without MQL coding or compilation. Clarify when Strategy Workshop applies saved edits to new trades.

@@ -17,3 +17,7 @@ These public guides on the MQL5 blog are the source of truth for the rule langua
 The rule language reference covers what signals, levels and exits share. The stops, targets, trails and exits guide covers what Multi Symbol Strategy Workshop adds on top: the `position.*` fields work only in its levels and exits, never in an entry signal, and never in Multi Timeframe Signal Workshop or Market Scanner Workshop.
 
 For each indicator a rule reads, open its family's guide and take the exact field name, its settings and their defaults from there.
+
+## Video walkthroughs
+
+- [Multi Symbol Strategy Workshop full tutorial](https://youtu.be/Ws2PxJalOMY) walks through setting up, running and testing a strategy in MetaTrader.

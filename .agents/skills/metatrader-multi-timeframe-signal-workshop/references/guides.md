@@ -15,3 +15,8 @@ These public guides on the MQL5 blog are the source of truth for the rule langua
 For each indicator a rule reads, open its family's guide and take the exact field name, its settings and their defaults from there.
 
 The same signal files also run in Market Scanner Workshop, which scans many symbols at once, as long as every timeframe in them is fixed (no `Chart`), and as entry signals in Multi Symbol Strategy Workshop, which trades them.
+
+## Video walkthroughs
+
+- [Multi Timeframe Signal Workshop full tutorial](https://youtu.be/ZDXKUbAn4cI) shows chart markers, the condition editor, groups, alerts and signal files.
+- [How to create custom indicator alerts](https://youtu.be/i5lHA5d0JRE) walks through setting up alerts in MetaTrader.
