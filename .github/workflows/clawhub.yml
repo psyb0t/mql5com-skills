@@ -1,0 +1,19 @@
+name: Publish Strategy Workshop skill
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  publish-skill:
+    uses: psyb0t/reusable-github-workflows/.github/workflows/clawhub-publish.yml@master
+    with:
+      skill_names: '["metatrader-multi-symbol-strategy-workshop"]'
+      publish_plugins: false
+      plugin_names: '[]'
+    secrets:
+      clawhub_token: ${{ secrets.CLAWHUB_TOKEN }}
