@@ -1,11 +1,11 @@
 ---
 name: "metatrader-multi-timeframe-signal-workshop"
-description: "Builds signals for Multi Timeframe Signal Workshop. Use to configure chart markers and alerts in MetaTrader."
+description: "Builds live-reloaded text signals without MQL coding or compilation. Use with Multi Timeframe Signal Workshop for chart markers and alerts."
 ---
 
 # Multi Timeframe Signal Workshop signal builder
 
-Turn the user's setup into signal files for the Market edition of Multi Timeframe Signal Workshop, and get them marking and alerting on the user's charts. It is an indicator, not an expert advisor: it marks and alerts only and places no orders. [Getting it into MetaTrader](references/metatrader-setup.md) says what you do and what the user does at each step, from installing it to the signal on the chart.
+Multi Timeframe Signal Workshop is a MetaTrader indicator that reads plain-text signal files and marks matching bars or sends alerts. Edit a signal file while the indicator is running and it reloads the rule without MQL coding or compilation. Follow [Getting it into MetaTrader](references/metatrader-setup.md) to install the indicator and load a signal on a chart.
 
 1. Establish whether the user runs MT5 or MT4 and whether the indicator appears under **Navigator > Indicators > Market**. If it is missing, send the user to install it from the MQL5 Market. It is free. The user handles any sign-in. [MT5 edition](https://www.mql5.com/en/market/product/207714), [MT4 edition](https://www.mql5.com/en/market/product/207716).
 2. Write down each signal: what it looks for, buy or sell side (the marker), and which timeframes it reads. Decide per signal between `Chart`, which follows the timeframe of the chart it runs on, and fixed timeframes such as `H4`, which mean the same on every chart. Resolve choices that change the result, such as a crossover (an event, true on one bar) versus a condition that stays true. Ask which alert channels the user wants: the Alert window, a sound, push or email.

@@ -1,11 +1,11 @@
 ---
 name: "metatrader-market-scanner-workshop"
-description: "Builds buckets and signals for Market Scanner Workshop. Use to configure multi-symbol scans and alerts in MetaTrader."
+description: "Builds live-reloaded scans without MQL coding or compilation. Use with Market Scanner Workshop to write JSON buckets and text signals."
 ---
 
 # Market Scanner Workshop scan builder
 
-Turn the user's scan into bucket and signal files for the Market edition of Market Scanner Workshop. A bucket is a named list of symbols and the signals checked on them; the scanner lists every symbol where a signal fires and alerts when one starts. It is an indicator, not an expert advisor: it places no orders. [Getting it into MetaTrader](references/metatrader-setup.md) says what you do and what the user does at each step, from installing it to the bucket on screen.
+Market Scanner Workshop is a MetaTrader indicator that reads JSON buckets and plain-text signals directly. A bucket names the symbols and signals to scan. The indicator lists matches and can send alerts when a signal fires. Edit the files while it is running and it reloads them without MQL coding or compilation. Follow [Getting it into MetaTrader](references/metatrader-setup.md) to install the scanner and load a bucket.
 
 1. Establish whether the user runs MT5 or MT4 and whether the scanner appears under **Navigator > Indicators > Market**. If it is missing, send the user to install their edition from the MQL5 Market. It is a paid product. The user handles any purchase, sign-in or activation. [MT5 edition](https://www.mql5.com/en/market/product/210286), [MT4 edition](https://www.mql5.com/en/market/product/210295). Attaching it takes over the whole chart window, so the user should put it on a spare chart.
 2. Write down each bucket: its name, its symbols in the broker's exact names (as Market Watch shows them), and its signals. For each signal: what it looks for, buy or sell side (the marker), and its timeframes. Every timeframe is fixed (`H4`, `D1`); a scanner has no chart timeframe, so `Chart` is refused. Resolve choices that change the result: a signal is listed while its rule holds on the last closed bar, so an event such as a cross needs `within_bars(..., N)` to stay listed for N bars. Ask which alert channels the user wants.
