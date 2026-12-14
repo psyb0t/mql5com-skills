@@ -4,7 +4,13 @@ Multi Symbol Strategy Workshop is a MetaTrader **expert advisor** (an automated 
 
 ## Install
 
-The user buys or rents and installs it from the listing, signed in with their MQL5 account, or from the terminal's own Market tab. Once installed it shows under **Navigator > Expert Advisors > Market** (`Ctrl+N` opens the Navigator). You cannot buy or install it for them.
+If the expert is missing, give the user these steps with the listing for their MetaTrader version.
+
+1. Sign in to your MQL5 account in the target terminal. Open the matching Market listing above or search for **Multi Symbol Strategy Workshop** in the terminal's **Market** tab.
+2. Buy or rent it if needed, then install it in that terminal using the same account.
+3. Press `Ctrl+N` and confirm it appears under **Navigator > Expert Advisors > Market**. If the purchase is missing, check the signed-in account and the MT4 or MT5 edition.
+
+The user handles sign-in, purchase and activation. Once they confirm installation, continue with their terminal's data directory.
 
 ## Put the files in place
 

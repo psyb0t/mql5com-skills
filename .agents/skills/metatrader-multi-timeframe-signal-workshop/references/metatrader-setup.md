@@ -4,7 +4,13 @@ Multi Timeframe Signal Workshop is a MetaTrader **indicator**, not an expert adv
 
 ## Install
 
-The user installs it from the listing (Download, signed in with their MQL5 account) or from the terminal's own Market tab. Once installed it shows under **Navigator > Indicators > Market** (`Ctrl+N` opens the Navigator). You cannot install it for them.
+If the indicator is missing, give the user these steps with the listing for their MetaTrader version.
+
+1. Sign in to your MQL5 account in the target terminal. Open the matching Market listing above or search for **Multi Timeframe Signal Workshop** in the terminal's **Market** tab.
+2. Select **Download** on the listing and install the free indicator in that terminal.
+3. Press `Ctrl+N` and confirm it appears under **Navigator > Indicators > Market**. If it is missing, check the MT4 or MT5 edition and the terminal where you installed it.
+
+The user handles sign-in and installation. Once they confirm installation, continue with their terminal's data directory.
 
 ## Put the files in place
 

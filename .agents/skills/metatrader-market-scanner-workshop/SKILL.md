@@ -1,6 +1,6 @@
 ---
 name: "metatrader-market-scanner-workshop"
-description: "Builds buckets and signal files for Market Scanner Workshop, the MetaTrader indicator that lists the symbols where your signals fire. Use when setting up a scan of many symbols with alerts."
+description: "Builds buckets and signals for Market Scanner Workshop. Use to configure multi-symbol scans and alerts in MetaTrader."
 ---
 
 # Market Scanner Workshop scan builder
@@ -9,7 +9,7 @@ Turn the user's scan into bucket and signal files for the Market edition of Mark
 
 1. Establish whether the user runs MT5 or MT4 and whether the scanner appears under **Navigator > Indicators > Market**. If it is missing, send the user to install their edition from the MQL5 Market. It is a paid product. The user handles any purchase, sign-in or activation. [MT5 edition](https://www.mql5.com/en/market/product/210286), [MT4 edition](https://www.mql5.com/en/market/product/210295). Attaching it takes over the whole chart window, so the user should put it on a spare chart.
 2. Write down each bucket: its name, its symbols in the broker's exact names (as Market Watch shows them), and its signals. For each signal: what it looks for, buy or sell side (the marker), and its timeframes. Every timeframe is fixed (`H4`, `D1`); a scanner has no chart timeframe, so `Chart` is refused. Resolve choices that change the result: a signal is listed while its rule holds on the last closed bar, so an event such as a cross needs `within_bars(..., N)` to stay listed for N bars. Ask which alert channels the user wants.
-3. Read [Workshop guides](references/guides.md) and fetch the guides it names for this job: the rule language reference, the indicator guide of every indicator the rules read, the scanner's user guide, and the scan examples for ready-made scans to start from. Take every field name, flag and default from them. Then read [Scanner files](references/scanner-files.md) for paths, formats and limits.
+3. Open the [Market Scanner Workshop guide](https://www.mql5.com/en/blogs/post/781588) and the [rule language reference](https://www.mql5.com/en/blogs/post/779986). Use [Workshop guides](references/guides.md) to find the indicator guide of every indicator the rules read, and the scan examples for ready-made scans to start from. Take every field name, flag and default from them. Then read [Scanner files](references/scanner-files.md) for paths, formats and limits.
 4. Give each bucket and signal file a distinct name. Put the files in place as [Getting it into MetaTrader](references/metatrader-setup.md#put-the-files-in-place) says: write them yourself when you can reach the terminal's data directory, otherwise hand the user every file with its exact name, directory and the save steps. A bucket names its signals by file name and holds at most 20.
 5. Check each rule against the guides: every name exists, every timeframe is fixed, no `position.*` field. Check every symbol name against the user's broker; a name the broker does not have is skipped without a message. Follow the [check steps](references/scanner-files.md#check-in-metatrader). If the terminal is not reachable, deliver the files as a draft and identify the remaining checks.
 

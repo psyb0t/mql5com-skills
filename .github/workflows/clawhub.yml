@@ -1,4 +1,4 @@
-name: Publish Strategy Workshop skill
+name: Publish Workshop product skills
 
 on:
   push:
@@ -9,10 +9,10 @@ permissions:
   contents: read
 
 jobs:
-  publish-skill:
+  publish-skills:
     uses: psyb0t/reusable-github-workflows/.github/workflows/clawhub-publish.yml@master
     with:
-      skill_names: '["metatrader-multi-symbol-strategy-workshop"]'
+      skill_names: '["metatrader-multi-symbol-strategy-workshop", "metatrader-multi-timeframe-signal-workshop", "metatrader-market-scanner-workshop"]'
       publish_plugins: false
       plugin_names: '[]'
     secrets:

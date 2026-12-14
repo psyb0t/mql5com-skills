@@ -4,4 +4,6 @@ This repository contains assistant skills for the MetaTrader Workshop products o
 
 The Claude Code and Codex plugin manifests live under `.agents/`. Keep their names and versions in sync. Keep skill documentation tied to the Market edition and its public guides. Test examples against the product or state in the skill which checks require access to MetaTrader.
 
-The version tag workflow publishes Multi Symbol Strategy Workshop to ClawHub. Keep the workflow allowlist explicit.
+Each skill covers one published MQL5 Market product. Include its MT4 and MT5 listings, installation and setup steps, and direct links to the public articles for the rules the product uses. Explain when the user has to act in MetaTrader and when the assistant can write the files.
+
+The version tag workflow publishes the three Workshop product skills to ClawHub. Keep the workflow allowlist explicit.
