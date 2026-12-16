@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.0 (2026-12-16)
+
+- Update the skills for Multi Symbol Strategy Workshop 1.3, MTF Signal Workshop 1.11 and Market Scanner Workshop 1.7.
+- Document efficiency ratio, Time, Session, Noise band, numeric windows with bars_ago, named zones and Session anchors, with standard examples and links to the full public references.
+- Add Broker clock setup and waiting behavior, including the Strategy Tester. Explain strategy entry-hours zones and daily clock exits that wait for the first quote after a closure.
+
 ## v0.1.2 (2026-12-14)
 
 - Link each Workshop skill to its full video tutorial, plus the custom alerts walkthrough for Multi Timeframe Signal Workshop.
